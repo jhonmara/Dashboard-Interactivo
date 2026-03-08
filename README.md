@@ -31,8 +31,3 @@ Este proyecto es un dashboard interactivo que consume datos de la API pública d
 
 https://www.coingecko.com/en/api
 
-## Autor
-
-Prueba técnica Frontend
-
-
