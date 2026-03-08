@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Crypto</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Dashboard de Criptomonedas</h1>
+
+        <!-- Filtro -->
+        <div class="filtros">
+            <label for="cryptoSelect">Selecciona criptomoneda:</label>
+
+            <select id="cryptoSelect">
+                <option value="bitcoin">Bitcoin</option>
+                <option value="ethereum">Ethereum</option>
+                <option value="litecoin">Litecoin</option>
+            </select>
+
+            <button id="btnCargar">Cargar datos</button>
+            <p id="mensaje"></p>
+
+        </div>
+
+
+        <!-- Grafica -->
+        <div class="grafica">
+            <canvas id="myChart"></canvas>
+            <canvas id="myChart2"></canvas>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
