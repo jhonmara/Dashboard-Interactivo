@@ -14,7 +14,6 @@ h1 {
     text-align: center;
 }
 
-/* filtros */
 
 .filtros {
     display: flex;
@@ -29,7 +28,6 @@ select, button {
     font-size: 16px;
 }
 
-/* grafica */
 
 .grafica {
     background: white;
@@ -37,7 +35,6 @@ select, button {
     border-radius: 10px;
 }
 
-/* responsive */
 
 @media (max-width: 600px) {
 

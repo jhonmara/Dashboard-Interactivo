@@ -1,7 +1,6 @@
 let chart;
 let chart2;
 
-// botón
 document.getElementById("btnCargar").addEventListener("click", cargarDatos);
 
 async function cargarDatos() {
